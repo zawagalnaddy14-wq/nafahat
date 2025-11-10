@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://nafahat.pages.dev/sitemap.xml
